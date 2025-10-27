@@ -1,3 +1,3 @@
 # pettern 
 
-Hi that is my pettern project
+Hi that is my pettern project (dropdown)
